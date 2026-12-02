@@ -2,18 +2,6 @@
   "username": "bamf-venom",
   "days": [
     {
-      "id": "contribution-day-component-1-0",
-      "date": "2025-12-01",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "id": "contribution-day-component-2-0",
-      "date": "2025-12-02",
-      "count": 0,
-      "level": 0
-    },
-    {
       "id": "contribution-day-component-3-0",
       "date": "2025-12-03",
       "count": 0,
@@ -2188,6 +2176,18 @@
     {
       "id": "contribution-day-component-1-52",
       "date": "2026-11-30",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "id": "contribution-day-component-2-52",
+      "date": "2026-12-01",
+      "count": 3,
+      "level": 2
+    },
+    {
+      "id": "contribution-day-component-3-52",
+      "date": "2026-12-02",
       "count": 0,
       "level": 0
     }
